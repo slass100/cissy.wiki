@@ -1,2 +1,2 @@
-# Man Page
+## Man Page
 

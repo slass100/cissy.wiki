@@ -1,4 +1,3 @@
-## Man Page
 
     CISSY(1)                         User Commands                        CISSY(1)
 

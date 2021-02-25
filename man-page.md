@@ -26,7 +26,7 @@
 
           -o <output filename>
 
-              reads from stdout, unless output file is specified
+              writes to stdout, unless output file is specified
 
 
        Processing Options
